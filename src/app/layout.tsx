@@ -1,3 +1,4 @@
+import { dana } from "@/configs/fonts/fonts";
 import "./globals.css";
 
 export default function RootLayout({
@@ -6,16 +7,16 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" dir="rtl">
+    <html className={dana.variable} lang="fa" dir="rtl">
       <body className="min-h-screen flex flex-col">
         <header className="bg-gray-200 h-20 flex justify-center items-center">
-          This is header
+          دوره معماری ری اکت
         </header> 
         <div className="flex justify-center items-center flex-1">
         {children}
         </div>
         <footer className="bg-gray-200 h-20 flex justify-center items-center">
-          This is Footer
+          این یک فوتر است
         </footer>
       </body>
     </html>
